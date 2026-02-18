@@ -1,6 +1,6 @@
 package Day_1;
 
-public class DisplayDefaultValueOfPrimitiveDataType {
+public class DisplayDefaultValueOfPrimitiveDataType_2 {
 
 	static byte a;
 	static short b;
